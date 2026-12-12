@@ -75,7 +75,7 @@ Unterrichtsmaterialien zu LLM/AI
 
 Unterrichtsmaterial Troubleshooting
 
--[FISI Troubleshooting](/learn/SI-Troubleshooting.pdf)
+- [FISI Troubleshooting](/learn/SI-Troubleshooting.pdf)
 
 ## Die Entstehung von Björn
 
