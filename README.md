@@ -82,6 +82,7 @@ Unterrichtsmaterial Datenbanken
 - [Datenbanken Modul 01-Das Zettelchaos](/learn/SI-DB-01.pdf)
 - [Datenbanken Modul 02-Die Große Tafel](/learn/SI-DB-02.pdf)
 - [Datenbanken Modul 03-Jeder braucht einen Namen](/learn/SI-DB-03.pdf)
+- [Datenbanken Modul 01-Die Mühle und das Rüttelsieb](/learn/SI-DB-Exkurs.pdf)
 
 ## Die Entstehung von Björn
 
