@@ -18,7 +18,9 @@ Direkter Einstieg in die Comics
 - [Björn Die Angriffssaga](/comics/Bjoern-Angriffssaga-SD.pdf)
 - [Björn Die Angriffssaga Druckversion](/comics/Bjoern-Angriffssaga.pdf)
 - [Björn Das Netzwerkreich Kapitel 1](/comics/Bjoern-Netzwerkreich-C1.pdf)
+- [Curriculum Kapitel 1](/learn/Bjoern-Netzwerkreich-C1-Curriculum.pdf)
 - [Björn Das Netzwerkreich Kapitel 2](/comics/Bjoern-Netzwerkreich-C2.pdf)
+- [Curriculum Kapitel 2](/learn/Bjoern-Netzwerkreich-C2-Curriculum.pdf)
 
 Matchingtabelle der Comics und Module/Curricula
 
@@ -47,8 +49,6 @@ Unterrichtseinheiten
 
 Unterrichtsmaterial Netzwerke
 
-- [Curriculum Kapitel 1](/learn/Bjoern-Netzwerkreich-C1-Curriculum.pdf)
-- [Curriculum Kapitel 2](/learn/Bjoern-Netzwerkreich-C2-Curriculum.pdf)
 - [FISI Modul 01-Netzwerkgrundlagen](/learn/SI-NW-01.pdf)
 - [FISI Modul 02-Endgeräte und Kommunikation](/learn/SI-NW-02.pdf)
 - [FISI Modul 03-Datenübertragung](/learn/SI-NW-03.pdf)
