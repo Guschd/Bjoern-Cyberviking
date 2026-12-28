@@ -74,20 +74,19 @@ Unterrichtsmaterialien zu LLM/AI
 
 Unterrichtsmaterial Troubleshooting
 
-- [TS Modul 1 Troubleshooting](/learn/SI-Troubleshooting.pdf)
-- [TS Modul 2](/learn/SI-Troubleshooting.pdf)
-- [TS Modul 3](/learn/SI-Troubleshooting.pdf)
-- [TS Modul 4](/learn/SI-Troubleshooting.pdf)
-- [TS Modul 5](/learn/SI-Troubleshooting.pdf)
-- [TS Modul 6](/learn/SI-Troubleshooting.pdf)
-- [TS Modul 7](/learn/SI-Troubleshooting.pdf)
-- [TS Modul 8](/learn/SI-Troubleshooting.pdf)
-- [FISI Troubleshooting](/learn/SI-Troubleshooting.pdf)
-- [FISI Troubleshooting](/learn/SI-Troubleshooting.pdf)
-- [FISI Troubleshooting](/learn/SI-Troubleshooting.pdf)
-- [FISI Troubleshooting](/learn/SI-Troubleshooting.pdf)
-- [FISI Troubleshooting](/learn/SI-Troubleshooting.pdf)
-- [FISI Troubleshooting](/learn/SI-Troubleshooting.pdf)
+- [TS Modul 01 Troubleshooting](/learn/SI-TS-01.pdf)
+- [TS Modul 02](/learn/SI-TS-03.pdf)
+- [TS Modul 03](/learn/SI-TS-03.pdf)
+- [TS Modul 04](/learn/SI-TS-04.pdf)
+- [TS Modul 05](/learn/SI-TS-05.pdf)
+- [TS Modul 06](/learn/SI-TS-06.pdf)
+- [TS Modul 07](/learn/SI-TS-07.pdf)
+- [TS Modul 08](/learn/SI-TS-08.pdf)
+- [TS Modul 09](/learn/SI-TS-09.pdf)
+- [TS Modul 10](/learn/SI-TS-10.pdf)
+- [TS Modul 11](/learn/SI-TS-11.pdf)
+- [TS Modul 12](/learn/SI-TS-12.pdf)
+- [TS Beispiele](/learn/SI-TS-Examples.pdf)
 
 Unterrichtsmaterial Datenbanken
 
