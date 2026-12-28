@@ -74,6 +74,19 @@ Unterrichtsmaterialien zu LLM/AI
 
 Unterrichtsmaterial Troubleshooting
 
+- [TS Modul 1 Troubleshooting](/learn/SI-Troubleshooting.pdf)
+- [TS Modul 2](/learn/SI-Troubleshooting.pdf)
+- [TS Modul 3](/learn/SI-Troubleshooting.pdf)
+- [TS Modul 4](/learn/SI-Troubleshooting.pdf)
+- [TS Modul 5](/learn/SI-Troubleshooting.pdf)
+- [TS Modul 6](/learn/SI-Troubleshooting.pdf)
+- [TS Modul 7](/learn/SI-Troubleshooting.pdf)
+- [TS Modul 8](/learn/SI-Troubleshooting.pdf)
+- [FISI Troubleshooting](/learn/SI-Troubleshooting.pdf)
+- [FISI Troubleshooting](/learn/SI-Troubleshooting.pdf)
+- [FISI Troubleshooting](/learn/SI-Troubleshooting.pdf)
+- [FISI Troubleshooting](/learn/SI-Troubleshooting.pdf)
+- [FISI Troubleshooting](/learn/SI-Troubleshooting.pdf)
 - [FISI Troubleshooting](/learn/SI-Troubleshooting.pdf)
 
 Unterrichtsmaterial Datenbanken
