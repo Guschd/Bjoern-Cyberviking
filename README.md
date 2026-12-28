@@ -74,12 +74,12 @@ Unterrichtsmaterialien zu LLM/AI
 
 Unterrichtsmaterial Troubleshooting
 
-- [TS Modul 01 Troubleshooting](/learn/SI-TS-01.pdf)
-- [TS Modul 02](/learn/SI-TS-03.pdf)
-- [TS Modul 03](/learn/SI-TS-03.pdf)
-- [TS Modul 04](/learn/SI-TS-04.pdf)
-- [TS Modul 05](/learn/SI-TS-05.pdf)
-- [TS Modul 06](/learn/SI-TS-06.pdf)
+- [TS Modul 01-Fehler verstehen](/learn/SI-TS-01.pdf)
+- [TS Modul 02-Hypothesen bilden](/learn/SI-TS-03.pdf)
+- [TS Modul 03-Ursachen prüfen](/learn/SI-TS-03.pdf)
+- [TS Modul 04-Sicher testen](/learn/SI-TS-04.pdf)
+- [TS Modul 05-Wahrnehmung verstehen](/learn/SI-TS-05.pdf)
+- [TS Modul 06-Zielbild klären, richtig planen](/learn/SI-TS-06.pdf)
 - [TS Modul 07](/learn/SI-TS-07.pdf)
 - [TS Modul 08](/learn/SI-TS-08.pdf)
 - [TS Modul 09](/learn/SI-TS-09.pdf)
