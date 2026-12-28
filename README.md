@@ -93,7 +93,7 @@ Unterrichtsmaterial Datenbanken
 - [DB Modul 01-Das Zettelchaos](/learn/SI-DB-01.pdf)
 - [DB Modul 02-Die Große Tafel](/learn/SI-DB-02.pdf)
 - [DB Modul 03-Jeder braucht einen Namen](/learn/SI-DB-03.pdf)
-- [DB Exkurs-Angriffe und Manipulation-Die Mühle und das verdorbene Korn](/learn/SI-DB-Exkurs.pdf)
+- [DB Exkurs-Angriffe und Manipulation](/learn/SI-DB-Exkurs.pdf)
 
 ## Die Entstehung von Björn
 
