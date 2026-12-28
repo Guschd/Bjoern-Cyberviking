@@ -87,7 +87,7 @@ Unterrichtsmaterial Troubleshooting
 - [TS Modul 11-Wiederkehrende Störungen erkennen](/learn/SI-TS-11.pdf)
 - [TS Modul 12-Bewährte Lösungen nutzen](/learn/SI-TS-12.pdf)
 - [TS Beispiele](/learn/SI-TS-Examples.pdf)
-- [TS Vollcurriculum](/learn/TS-Vollcurriculum.pdf)
+- [TS Vollcurriculum](/learn/SI-TS-Vollcurriculum.pdf)
 
 Unterrichtsmaterial Datenbanken
 
